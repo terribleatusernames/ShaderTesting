@@ -124,7 +124,7 @@ public class PlayerController : MonoBehaviour
             coyoteTimeCounter = 0f;
             isJumping = false;
         }
-        print(velocity);
+       
 
         rb.linearVelocity = velocity;
 

@@ -909,8 +909,8 @@
     "m_PerRendererData": false,
     "m_customAttributes": [],
     "m_Value": {
-        "x": 200.0,
-        "y": 200.0,
+        "x": 300.0,
+        "y": 300.0,
         "z": 0.0,
         "w": 0.0
     }
@@ -1183,7 +1183,7 @@
     "m_Hidden": false,
     "m_ShaderOutputName": "X",
     "m_StageCapability": 3,
-    "m_Value": 15.0,
+    "m_Value": 30.0,
     "m_DefaultValue": 0.0,
     "m_Labels": [],
     "m_LiteralMode": false
