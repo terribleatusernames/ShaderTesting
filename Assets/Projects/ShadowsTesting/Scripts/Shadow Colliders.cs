@@ -13,7 +13,19 @@ public class ShadowColliders : MonoBehaviour
     public GameObject polygonColliderHolder;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
+
     void Start()
+    {
+        GenerateShadowColliders();
+    }
+
+
+    private void DeleteShadowColliders()
+    {
+        
+    }
+
+    private void GenerateShadowColliders()
     {
         float lightY = lightTransform.position.y;
 
